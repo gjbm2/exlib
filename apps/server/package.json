@@ -1,0 +1,26 @@
+{
+  "name": "@exlib/server",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "clean": "rm -rf dist .turbo",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@exlib/core": "*",
+    "fastify": "^5",
+    "@fastify/cors": "^10",
+    "@fastify/multipart": "^9",
+    "openai": "^4",
+    "sharp": "^0.33"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "tsx": "^4",
+    "@types/node": "^22"
+  }
+}

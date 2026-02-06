@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "ExLib",
+    "slug": "exlib",
+    "version": "0.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "exlib",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.exlib.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "ExLib needs camera access to scan your bookshelves"
+      }
+    },
+    "android": {
+      "package": "com.exlib.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1a1a2e"
+      },
+      "permissions": ["CAMERA"]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "ExLib needs camera access to scan your bookshelves",
+          "enableFrameProcessors": true
+        }
+      ]
+    ]
+  }
+}
